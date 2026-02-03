@@ -1,0 +1,133 @@
+:root {
+        --neutral-bg: #f2f2f2;
+        --intention-bg: #ffffff;
+        --intensity-bg: #0b0b0b;
+
+        --neutral-text: #111;
+        --fade-text: rgba(0,0,0,0.3);
+        --fade-text-dark: rgba(255,255,255,0.25);
+
+        --accent-intention: #1f6feb;
+        --accent-intensity: #ff2e2e;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont;
+    }
+
+    body {
+        height: 100vh;
+        background: var(--neutral-bg);
+        transition: background 0.6s ease;
+        overflow: hidden;
+    }
+
+    .container {
+        display: flex;
+        height: 100%;
+        width: 100%;
+    }
+
+    .panel {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.6s ease;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .content {
+        text-align: center;
+        transition: all 0.6s ease;
+    }
+
+    .title {
+        font-size: 3rem;
+        letter-spacing: 0.2em;
+        font-weight: 600;
+    }
+
+    .subtitle {
+        margin-top: 16px;
+        font-size: 0.9rem;
+        letter-spacing: 0.15em;
+        opacity: 0.7;
+    }
+
+    /* Neutral state */
+    .intention .title,
+    .intention .subtitle {
+        color: var(--neutral-text);
+    }
+
+    .intensity .title,
+    .intensity .subtitle {
+        color: var(--neutral-text);
+    }
+
+    /* Hover: INTENTION */
+    body.intention-active {
+        background: var(--intention-bg);
+    }
+
+    body.intention-active .intention {
+        flex: 1.2;
+    }
+
+    body.intention-active .intensity {
+        flex: 0.8;
+    }
+
+    body.intention-active .intention .title {
+        color: var(--accent-intention);
+        letter-spacing: 0.3em;
+    }
+
+    body.intention-active .intensity .title,
+    body.intention-active .intensity .subtitle {
+        color: var(--fade-text);
+    }
+
+    /* Hover: INTENSITY */
+    body.intensity-active {
+        background: var(--intensity-bg);
+    }
+
+    body.intensity-active .intensity {
+        flex: 1.2;
+    }
+
+    body.intensity-active .intention {
+        flex: 0.8;
+    }
+
+    body.intensity-active .intensity .title {
+        color: var(--accent-intensity);
+        letter-spacing: 0.35em;
+        transform: scale(1.05);
+    }
+
+    body.intensity-active .intensity .subtitle {
+        color: rgba(255,255,255,0.8);
+    }
+
+    body.intensity-active .intention .title,
+    body.intensity-active .intention .subtitle {
+        color: var(--fade-text-dark);
+    }
+
+    /* Small helper text */
+    .hint {
+        position: absolute;
+        bottom: 30px;
+        width: 100%;
+        text-align: center;
+        font-size: 0.7rem;
+        letter-spacing: 0.15em;
+        opacity: 0.4;
+    }

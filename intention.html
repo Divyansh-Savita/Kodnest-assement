@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>INTENTION</title>
+
+<style>
+:root {
+    --bg: #ffffff;
+    --fg: #111111;
+    --muted: #666666;
+    --accent: #1f6feb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont;
+    line-height: 1.6;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10vw;
+}
+
+.header-content {
+    max-width: 800px;
+}
+
+.header h1 {
+    font-size: 3.2rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
+.header p {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: var(--muted);
+    max-width: 600px;
+}
+
+/* ---------- SECTION ---------- */
+.section {
+    padding: 120px 10vw;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+}
+
+/* ---------- CARD ---------- */
+.card img {
+    width: 100%;
+    display: block;
+    filter: grayscale(1);
+    transition: filter 300ms ease, transform 300ms ease;
+}
+
+.card:hover img {
+    filter: grayscale(0);
+    transform: scale(1.02);
+}
+
+.card h3 {
+    margin-top: 18px;
+    font-size: 1rem;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+}
+
+.card p {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: var(--muted);
+    max-width: 90%;
+}
+
+/* ---------- FOOTER IMAGES ---------- */
+/* .footer-images {
+    
+} */
+
+.footer-images img {
+    width: 100%;
+    height: 260px;
+    object-fit:cover;
+    
+}
+
+/* ---------- SMALL ---------- */
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-images {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-content">
+        <h1>INTENTION</h1>
+        <p>
+            My intention is simple and uncompromising:  
+            to solve real problems using clear thinking and strong coding fundamentals.  
+            Not noise. Not shortcuts. Just understanding.
+        </p>
+    </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<section class="section">
+    <div class="grid">
+
+        <div class="card">
+            <img src="intention1.jpg" alt="problem clarity">
+            <h3>CLARITY</h3>
+            <p>
+                I approach problems by stripping them down to their core.
+                Before writing code, I understand the structure beneath it.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="intention2.jpg" alt="logic">
+            <h3>LOGIC</h3>
+            <p>
+                Code is not syntax to me.
+                It is a logical language used to express decisions, constraints, and flow.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="intention3.webp" alt="engineering mindset">
+            <h3>ENGINEERING</h3>
+            <p>
+                I don’t aim to make things work once.
+                I aim to build systems that make sense, scale, and endure.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="intention4.webp" alt="focus">
+            <h3>FOCUS</h3>
+            <p>
+                One problem at a time.
+                Depth over speed.
+                Completion over distraction.
+            </p>
+        </div>
+
+    </div>
+</section>
+<hr>
+<hr>
+<hr>
+<hr>
+<hr>
+<hr>
+<hr>
+<!-- FOOTER IMAGES -->
+<footer class="footer-images">
+    <img src="./0g7llcqtmzfg1.png" />
+    
+</footer>
+
+</body>
+</html>
